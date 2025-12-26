@@ -1,0 +1,5 @@
+python-telegram-bot
+moviepy
+imageio-ffmpeg
+requests
+deep-translator
